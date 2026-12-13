@@ -17,6 +17,10 @@ The API key is held in memory only and is not saved by the app. Your key and tra
 
 The Android project uses Gradle, Kotlin, and the Android SDK. The `Android build` GitHub Actions workflow builds a debug APK for pull requests and pushes to `main`.
 
+## Website
+
+The project landing page is `index.html`. The `Deploy website` workflow publishes it to GitHub Pages when it is merged to `main`; GitHub Pages must be enabled for this repository with GitHub Actions as its deployment source.
+
 ## Google Play release
 
 This repository contains the native transcript/SRT translation app; it no longer wraps the Google AI Studio website. A Play release still requires a Google Play developer account, a signed Android App Bundle, store listing assets and details, and completion of Play Console's app-content and Data safety declarations. The privacy policy must be published at a public URL for the store listing.
