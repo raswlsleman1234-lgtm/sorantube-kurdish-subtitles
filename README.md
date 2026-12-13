@@ -39,6 +39,12 @@ SoranTube AI Studio بەهێزە لەلایەن مۆدێلە زیرەکەکان�
 
 ئەم پرۆژەیە لەسەر **Google AI Studio** کاردەکات؛ نەک لە ژێر خانەی کۆددا، و پێویستی بە دامەزراندنی ئاپێکی جیاواز نییە.
 
+## وەشانی ئەندرۆید
+
+پڕۆژەکە ئێستا وەشانی سەرەتایی ئەندرۆیدی هەیە کە ئاپی Google AI Studio لە ناو WebView پیشان دەدات. لە GitHub Actions، workflowی **Android build** لەگەڵ هەر pushێک APKی تاقیکردنەوە دروست دەکات و وەک artifact پاشەکەوتی دەکات.
+
+تێبینی: ئەمە وێب‌ڤیو-وەشانی ماڵپەڕە، نەک ئەپی ئەندرۆیدی نیتیو. چوونەژوورەوەی Google لە WebView ڕەنگە بەهۆی سنووردارکردنی Google کار نەکات، و Google Play ڕەنگە ئەپی تەنها WebView ڕەت بکاتەوە. بڵاوکردنەوە لە Play Store پێویستی بە تۆماری ئەکاونتی developer، پەڕگەی AABی واژۆکراو، و تەواوکردنی داواکارییەکانی Google Play هەیە.
+
 ## لینکی ئاپ
 
 🔗 [کردنەوەی SoranTube لە Google AI Studio](https://ai.studio/apps/179929fe-9c8f-4bfc-b3eb-7b4cc09969c4?fullscreenApplet=true)

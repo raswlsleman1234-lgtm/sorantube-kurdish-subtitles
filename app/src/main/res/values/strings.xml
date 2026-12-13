@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SoranTube</string>
+    <string name="load_error">پەیوەندی بە سۆرانتیوب نەکرا. پەیوەندی ئینتەرنێتەکەت بپشکنە و دووبارە هەوڵ بدەرەوە.</string>
+    <string name="retry">دووبارە هەوڵدانەوە</string>
+    <string name="insecure_link_blocked">بەستەری ناپارێزراو کراوە.</string>
+    <string name="link_not_supported">ئەم بەستەرە لەم ئامێرەدا پشتگیری ناکرێت.</string>
+</resources>
