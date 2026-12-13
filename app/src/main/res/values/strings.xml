@@ -1,7 +1,22 @@
 <resources>
     <string name="app_name">SoranTube</string>
-    <string name="load_error">پەیوەندی بە سۆرانتیوب نەکرا. پەیوەندی ئینتەرنێتەکەت بپشکنە و دووبارە هەوڵ بدەرەوە.</string>
-    <string name="retry">دووبارە هەوڵدانەوە</string>
-    <string name="insecure_link_blocked">بەستەری ناپارێزراو کراوە.</string>
-    <string name="link_not_supported">ئەم بەستەرە لەم ئامێرەدا پشتگیری ناکرێت.</string>
+    <string name="intro">Transcript یان SRT بلکێنە بۆ وەرگێڕانی بۆ کوردیی سۆرانی. ئەم ئەپە بەستەری ڤیدیۆی YouTube ناهێنێتەوە.</string>
+    <string name="api_key_label">کلیلی Gemini API</string>
+    <string name="api_key_hint">کلیلی APIی خۆت لێرە دابنێ</string>
+    <string name="api_key_note">کلیلەکەت تەنها لەم سێشنەدا بەکاردێت و لە ئامێرەکەتدا پاشەکەوت ناکرێت. transcript و کلیلەکەت بۆ Google Gemini دەنێردرێن.</string>
+    <string name="transcript_label">Transcript یان SRT</string>
+    <string name="transcript_hint">دەقی transcript یان ناوەڕۆکی فایلێکی SRT بلکێنە…</string>
+    <string name="translate">وەرگێڕان بۆ کوردیی سۆرانی</string>
+    <string name="translating">وەرگێڕان لە پێشە…</string>
+    <string name="translation_complete">وەرگێڕان تەواو بوو.</string>
+    <string name="result_label">ئەنجامی وەرگێڕان</string>
+    <string name="result_hint">ئەنجامی وەرگێڕان لێرە دەردەکەوێت</string>
+    <string name="copy_result">کۆپی‌کردنی ئەنجام</string>
+    <string name="result_copied">ئەنجام کۆپی کرا.</string>
+    <string name="nothing_to_copy">هیچ ئەنجامێک نییە بۆ کۆپی‌کردن.</string>
+    <string name="missing_api_key">تکایە کلیلی Gemini API بنووسە.</string>
+    <string name="missing_transcript">تکایە transcript یان SRT بلکێنە.</string>
+    <string name="network_error">پەیوەندی بە Gemini نەکرا. ئینتەرنێت بپشکنە و دووبارە هەوڵ بدەرەوە.</string>
+    <string name="response_error">وەڵامی Gemini نەخوێندرایەوە. دووبارە هەوڵ بدەرەوە.</string>
+    <string name="api_error">داواکاریی Gemini سەرکەوتوو نەبوو. کلیلی API و سنووری بەکارهێنان بپشکنە.</string>
 </resources>
