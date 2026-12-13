@@ -1,54 +1,22 @@
 # SoranTube
 
-**سۆرانتیوب** ئامرازێکی زیرەکی دەستکردە بۆ وەرگێڕانی و دروستکردنی ژێرنووسی یوتیوب بە **کوردی سۆرانی**.
+SoranTube is a native Android app for translating pasted transcripts and SRT subtitles into Sorani Kurdish with the Google Gemini API.
 
-<div align="center">
+## Use
 
-[![Launch SoranTube](https://img.shields.io/badge/🚀_Launch-SoranTube-blueviolet)](https://ai.studio/apps/179929fe-9c8f-4bfc-b3eb-7b4cc09969c4?fullscreenApplet=true)
+1. Create your own Gemini API key in Google AI Studio.
+2. Open SoranTube and enter the key.
+3. Paste plain transcript text or SRT content.
+4. Translate, then copy the result.
 
-</div>
+For SRT input, the app asks Gemini to preserve subtitle numbers and timestamps. The app does not fetch transcripts from YouTube URLs.
 
-## دەربارە
+The API key is held in memory only and is not saved by the app. Your key and transcript are sent directly to Google's Gemini API for processing. Review Google's terms and the [privacy policy](PRIVACY.md) before use. Gemini API usage may incur charges under your Google account.
 
-SoranTube AI Studio بەهێزە لەلایەن مۆدێلە زیرەکەکانی Google Gemini بۆ وەرگێڕانی دەقی ڤیدیۆی یوتیوب بۆ کوردی سۆرانی. ئەم ئامرازە سیاقی ڕستەکان دەبینێت و ژێرنووسێکی ورد و سروشتی دروست دەکات.
+## Build
 
-### تایبەتمەندییەکان
+The Android project uses Gradle, Kotlin, and the Android SDK. The `Android build` GitHub Actions workflow builds a debug APK for pull requests and pushes to `main`.
 
-- **وەرگێڕانی خێرا و لەسەر بنەمای سیاق**
-- **دروستکردنی ژێرنووس بۆ ڤیدیۆی یوتیوب**
-- **دەقی کوردی سۆرانی بە شێوازی ڕێزمانی گونجاو**
-- **کارکردن ڕاستەوخۆ لە وێبگەڕ**
-- **پێویستی بە دامەزراندن نییە**
-- **گواستنەوەی ئاسانەوەی ژێرنووس بۆ کۆپی یان داگرتن**
+## Google Play release
 
-## چۆنیەتی بەکارهێنان
-
-1. لە [سۆرانتیوب لە Google AI Studio](https://ai.studio/apps/179929fe-9c8f-4bfc-b3eb-7b4cc09969c4?fullscreenApplet=true) بکەرەوە.
-2. بەستەری ڤیدیۆی یوتیوب یان دەقی بیرو لێدوانەکە بلکێنە.
-3. چاوەڕێ بکە سۆرانتیوب دەقەکە وەربگێڕێت و ژێرنووسەکە دروست بکات.
-4. ژێرنووسی کوردی کۆپی بکە یان داگرتنی بکە.
-
-## تواناکانی وەرگێڕان
-
-- وەرگێڕانی لە زمانەکان بۆ کوردی سۆرانی
-- هەڵسەنگاندنی سیاق و واتای ڕستەکان
-- ڕێکخستنی دەق بۆ بەکارهێنانی لە ژێرنووسی ڤیدیۆ
-- دابینکردنی فۆرماتێکی گونجاو بۆ کۆپی یان داگرتن
-
-## پلاتفۆرم
-
-ئەم پرۆژەیە لەسەر **Google AI Studio** کاردەکات؛ نەک لە ژێر خانەی کۆددا، و پێویستی بە دامەزراندنی ئاپێکی جیاواز نییە.
-
-## وەشانی ئەندرۆید
-
-پڕۆژەکە ئێستا وەشانی سەرەتایی ئەندرۆیدی هەیە کە ئاپی Google AI Studio لە ناو WebView پیشان دەدات. لە GitHub Actions، workflowی **Android build** لەگەڵ هەر pushێک APKی تاقیکردنەوە دروست دەکات و وەک artifact پاشەکەوتی دەکات.
-
-تێبینی: ئەمە وێب‌ڤیو-وەشانی ماڵپەڕە، نەک ئەپی ئەندرۆیدی نیتیو. چوونەژوورەوەی Google لە WebView ڕەنگە بەهۆی سنووردارکردنی Google کار نەکات، و Google Play ڕەنگە ئەپی تەنها WebView ڕەت بکاتەوە. بڵاوکردنەوە لە Play Store پێویستی بە تۆماری ئەکاونتی developer، پەڕگەی AABی واژۆکراو، و تەواوکردنی داواکارییەکانی Google Play هەیە.
-
-## لینکی ئاپ
-
-🔗 [کردنەوەی SoranTube لە Google AI Studio](https://ai.studio/apps/179929fe-9c8f-4bfc-b3eb-7b4cc09969c4?fullscreenApplet=true)
-
-## Keywords
-
-SoranTube, SoranTube AI Studio, Kurdish Subtitles, Sorani Kurdish YouTube Subtitles, Google AI Studio Kurdish, ژێرنووسی کوردی, سۆرانتیوب, وەرگێڕانی ڤیدیۆ بۆ کوردی
+This repository contains the native transcript/SRT translation app; it no longer wraps the Google AI Studio website. A Play release still requires a Google Play developer account, a signed Android App Bundle, store listing assets and details, and completion of Play Console's app-content and Data safety declarations. The privacy policy must be published at a public URL for the store listing.
